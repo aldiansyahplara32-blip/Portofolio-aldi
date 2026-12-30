@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Aldi | Personal Portofolio</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!-- NAVBAR -->
+        <header>
+            <nav class="navbar">
+                <a href="#" class="logo">ALDI<span></span></a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"> 
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#project">Project</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <button id="themeToggle" class="theme-btn" aria-label="Ganti-tema">☀️</button>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- HOME -->
+            <section class="hero" id="home">
+                <div class="hero-content"> 
+
+                    <p class="greeting">HALO, SAYA ADALAH</p>
+
+                    <h1>Aldiansyah <span>Developer.</span></h1>
+
+                    <h2>Pelajar TKJ | web Developer Pemula</h2>
+
+                    <p class="description">
+                        Saya sedang belajar teknologi, programing, networking, dan cybersecurity,
+                        Saya suka membuat sesuatu yang bermamfaat melalui teknologi.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#project" class="btn primary">
+                            Lihat Project
+                        </a>
+
+                        <a href="#contact" class="btn secondary">
+                            Hubungi Saya
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="profile.jpg" alt="Foto Profil Aldi"> 
+                </div>
+            </section>
+            
+            <!-- ABOUT -->
+            <section class="section" id="about">
+                <div class="about-content">
+                    <p class="section-label">INTRODUCTION</p>
+                    <h2>Tentang Saya</h2>
+                    <h3>Halo, saya Aldiansyah</h3>
+
+                    <p>
+                        Saya adalah siswa SMK jurusan TKJ yang sedang belajar programing, networking, dan cybersecurity.
+                    </p>
+
+                    <p>
+                        Saya memiliki semangat untuk terus belajar dan membangunkan kemampuan di bidang teknologi.
+                    </p>
+
+                    <a href="#skills" class="btn">Lihat Skill Saya</a>
+                </div>
+            </section>
+
+            <!-- SKILLS -->
+             <section class="section" id="contact">
+                <p class="section-label">MY ABILITES</p>
+                <H2>Skill Saya</H2>
+
+                <div class="skill-container">
+                    <div class="skill-card">
+                        <h3>HTML</h3>
+                        <p>Struktur halaman website</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>CSS</h3>
+                        <p>Desain dan tampilan website</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>Interaksi website</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Networking</h3>
+                        <p>Dasar Jaringan komputer</p>
+                    </div>
+                </div>
+             </section>
+
+             <!-- PROJECT -->
+             <section class="section" id="project">
+                <p class="section-label">MY WORK</p>
+                <h2>Project Saya</h2>
+
+                <div class="project-container">
+
+                    <article class="project-card">
+                        <div class="project-number">01</div>
+                        <h3>Personal Portofolio</h3>
+                        <p>
+                            Website pribadi untuk memperkenalkan profil dan kemampuan saya.
+                        </p>
+                        <span>HTML • CSS • JavaScript</span>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="projecr-number">02</div>
+                        <h3>Mini Online Store</h3>
+                        <p>
+                            Project latihan membuat toko online sederhana.
+                        </p>
+                        <span>HTML • CSS • JavaScript</span>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">03</div>
+                        <h3>Network Simulation</h3>
+                        <p>
+                            Project latihan simulasi jaringan komputer.
+                        </p>
+                        <span>Networking</span>
+                    </article>
+
+                </div>
+             </section>
+
+             <!-- CONTACT -->
+             <secton class="section Contact" id="Contact">
+                <p class="section-label">GET IN TOUCH</p>
+                <h2>Mari Terhubung!</h2>
+
+                <p>
+                    Saya terbuka untuk belajar, berkolaborasi, dan mengerjakan project bersama.
+                </p>
+
+                <a href="mailto:aldi200930@gmail.com" class="btn primary">
+                    Kirim Email
+                </a>
+             </secton>
+
+        </main>
+        
+        <!-- FOOTER -->
+        <footer>
+            <p>
+                Name; <span id="year"></span> Aldi.
+                Dibuat dengan HTML, CSS, JavaScript.
+            </p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</hmtl>
